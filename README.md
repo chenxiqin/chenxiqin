@@ -1,5 +1,14 @@
-## Hi there 👋
+## Hi there, I'm Chenxi !👋
+### CS + Data Science @ UC Berkeley
 
+## 👩🏼‍💻 Software Developement Project
+- 🔹 **AI Engineer: RAG**    
+→ [RAG-challenge](https://github.com/chenxiqin/Eluvio-RAG-challenge)
+
+
+## 📊 Data/ML Project
+- 🔹 **ITCH Order Book Reconstruction**
+- 🔹 **CHD Risk Prediction (Imbalanced ML)**   
 <!--
 **chenxiqin/chenxiqin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +23,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
