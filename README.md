@@ -7,7 +7,8 @@
 
 
 ## 📊 Data/ML Project
-- 🔹 **ITCH Order Book Reconstruction**
+- 🔹 **ITCH Order Book Reconstruction**   
+→ [Nasdaq-itch-pipeline](https://github.com/chenxiqin/Nasdaq-itch-pipeline)
 - 🔹 **CHD Risk Prediction (Imbalanced ML)**   
 <!--
 **chenxiqin/chenxiqin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
